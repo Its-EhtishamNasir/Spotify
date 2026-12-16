@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Spotify</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <nav>
+    <!-- Left section: logo + home -->
+    <div class="start">
+      <a href="#" class="logo">
+        <img width="55px" src="assets/spotify-logo.svg" alt="Spotify Logo">
+      </a>
+      <button class="icon-btn" type="button" aria-label="Go to home">
+        <img width="22px" src="assets/home screenshot.png" alt="Home">
+      </button>
+    </div>
+
+    <!-- Middle section: search -->
+    <div class="middle">
+      <label class="sr-only" for="input">Search songs</label>
+      <input id="input" type="search" placeholder="What do you want to play?" autocomplete="off">
+    </div>
+
+    <!-- Right section: links + buttons -->
+    <ul class="navflex">
+      <li><a href="#">Premium</a></li>
+      <li><a href="#">Support</a></li>
+      <li><a href="#">Download</a></li>
+      <li class="divider"><img height="24px" src="assets/line-l.svg" alt=""></li>
+      <li><a href="#">Install App</a></li>
+      <li><a href="#" class="btn btn-signup">Sign up</a></li>
+      <li><a href="#" class="btn btn-login">Log in</a></li>
+    </ul>
+  </nav>
+
+  <section class="main">
+    <section class="left">
+      <div class="library">
+        <h3>Your Library</h3>
+        <button type="button" aria-label="Add to library"><img src="assets/plus.png" alt=""></button>
+      </div>
+
+      <div class="twobox">
+        <div class="box">
+          <h3>Create Your First Playlist</h3>
+          <p>Its easy we'll help you</p>
+          <button type="button">Create playlist</button>
+
+        </div>
+
+        <div class="box box2">
+          <h3>Let's find some podcasts</h3>
+          <p>we'll keep you updated on new episode</p>
+          <button type="button">Browse podcasts</button>
+
+        </div>
+      </div>
+      <footer class="leftfooter">
+        <span><a href=""></a>legal</span>
+        <span><a href=""></a>Safety & Privacy Center</span>
+        <span><a href=""></a>Privacy Policy</span>
+        <span><a href=""></a>Cookies</span>
+        <span><a href=""></a>About Ads</span>
+        <span><a href=""></a>Accessibility</span>
+        <div class="engbutton">
+          <button type="button">English</button>
+        </div>
+
+      </footer>
+    </section>
+
+    <section class="right">
+      <div class="heading">
+        <h1>Trending Songs</h1>
+      </div>
+
+      <div class="cardcontainer">
+        
+        <div class="card">
+          <img src="https://c.saavncdn.com/editorial/Chartbusters2026Hindi_20260706103842_500x500.jpg" alt="">
+          <button class="play-btn" type="button" aria-label="Play Chartbuster">▶</button>
+          <h3>Chartbuster</h3>
+          <p>New hindi song</p>
+        </div>
+        <div class="card">
+          <img src="https://c.saavncdn.com/307/Boom-Shaka-Hindi-2026-20260428064906-150x150.jpg?bch=496706" alt="">
+          <button class="play-btn" type="button" aria-label="Play Boom Shaka">▶</button>
+          <h3>Boom Shaka</h3>
+          <p>Released new indian song</p>
+        </div>
+        <div class="card">
+          <img src="https://c.saavncdn.com/440/Raksha-Bandhan-Hindi-2022-20230212112927-150x150.jpg?bch=496706" alt="">
+          <button class="play-btn" type="button" aria-label="Play Raksha Badhan">▶</button>
+          <h3>Raksha Badhan</h3>
+          <p>Raksha bandhan indian famous song</p>
+        </div>
+        <div class="card">
+          <img src="https://c.saavncdn.com/178/Main-Vaapas-Aaunga-Hindi-2026-20260610193303-150x150.jpg?bch=496706" alt="">
+          <button class="play-btn" type="button" aria-label="Play Main vapas">▶</button>
+          <h3>Main vapas</h3>
+          <p>Irshad kamil, A.R....</p>
+        </div>
+    
+        <div class="card">
+          <img src="https://c.saavncdn.com/689/Cocktail-2-Hindi-2026-20260629161048-150x150.jpg?bch=496706" alt="">
+          <button class="play-btn" type="button" aria-label="Play Cocktail 2">▶</button>
+          <h3>Cocktail 2</h3>
+          <p>Pritam, new song</p>
+        </div>
+        <div class="card">
+          <img src="https://c.saavncdn.com/820/Awarapan-2-Hindi-2026-20260811181221-150x150.jpg?bch=496706" alt="">
+          <button class="play-btn" type="button" aria-label="Play Awarapan 2">▶</button>
+          <h3>Awarapan 2</h3>
+          <p>Mitoon, pritam</p>
+        </div>
+        <div class="card">
+          <img src="https://c.saavncdn.com/978/Musafir-Cafe-Songs-from-the-Netflix-Series-Hindi-2026-20260727151003-150x150.jpg?bch=496706" alt="">
+          <button class="play-btn" type="button" aria-label="Play Musafir Cafe">▶</button>
+          <h3>Musafir Cafe</h3>
+          <p>Various, artist</p>
+        </div>
+        
+      </div>
+
+      <div class="playmusicbar">
+
+        <div class="songinfo">
+          
+
+        </div>
+
+        <div class="playbutton">
+          <button type="button" aria-label="Previous song"><img src="assets/play button/previous-dark.svg" alt=""></button>
+          <button type="button" aria-label="Play or pause"><img src="assets/play button/play-button.svg" alt=""></button>
+          <button type="button" aria-label="Next song"><img src="assets/play button/next-dark.svg" alt=""></button>
+        </div>
+
+        <div class="songtime">
+          <input id="seekbar" type="range" min="0" max="100" value="0" aria-label="Seek through song">
+          <span id="songTimeText">0:00 / 0:00</span>
+        </div>
+      </div>
+
+    </section>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

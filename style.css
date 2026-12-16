@@ -1,0 +1,688 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-color: #000;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 10px 24px;
+  background-color: #000;
+}
+
+/* ---------- Left: logo + home ---------- */
+.start {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-shrink: 0;
+}
+
+.logo img {
+  display: block;
+}
+
+.icon-btn {
+  background: #1f1f1f;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.icon-btn:hover {
+  background: #2a2a2a;
+}
+
+/* ---------- Middle: search ---------- */
+.middle {
+  width: 80%;
+  display: flex;
+  justify-content: center;
+  max-width: 480px;
+}
+
+#input {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 500px;
+  border: none;
+  outline: none;
+  background-color: #1f1f1f;
+  color: #fff;
+  font-size: 14px;
+}
+
+#input::placeholder {
+  color: #b3b3b3;
+}
+
+#input:focus {
+  background-color: #2a2a2a;
+  box-shadow: 0 0 0 2px #fff;
+}
+
+/* ---------- Right: nav links + buttons ---------- */
+.navflex {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+.navflex li a {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: color 0.15s ease;
+}
+
+.navflex li a:hover {
+  color: #fff;
+}
+
+.divider img {
+  display: block;
+  opacity: 1;
+  height: 35px;
+}
+
+/* Buttons (Sign up / Log in) */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 500px;
+  color: #fff !important;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-signup {
+  color: #fff !important;
+}
+
+.btn-signup:hover {
+  transform: scale(1.04);
+}
+
+.btn-login {
+  background-color: #fff;
+  color: #000 !important;
+}
+
+.btn-login:hover {
+  background-color: #f0f0f0;
+  transform: scale(1.04);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .navflex li a:not(.btn) {
+    display: none;
+  }
+  .divider {
+    display: none;
+  }
+  .middle {
+    max-width: 260px;
+  }
+}
+
+.main{
+  width: calc(100% - 10px);
+  height: calc(100vh - 70px);
+  display: flex;
+  gap: 8px;
+  margin: 5px;
+  overflow: hidden;
+}
+
+.left{
+  background-color: #131111;
+  flex: 0 0 25%;
+  width: 25%;
+  height: 100%;
+  min-height: 0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.right{
+  background-color: #131111;
+  flex: 1 1 auto;
+  width: auto;
+  height: 100%;
+  min-height: 0;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.library{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 10px;
+}
+
+.library button{
+  background: #222020;
+  border: none;
+  border-radius: 50%;
+  width: 35px;
+  height: 35px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.library h3{
+  color: white;
+}
+
+.library button img{
+  width: 25px;
+}
+
+.twobox{
+  height: 235px;
+  overflow-y: auto;
+  border-radius: 10px;
+  margin-top: 40px;
+}
+
+/* ---------- Designing spotify scrollbar ---------- */
+.twobox::-webkit-scrollbar {
+    width: 8px;
+}
+
+.twobox::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.twobox::-webkit-scrollbar-thumb {
+    background: gray;
+    border-radius: 10px;
+}
+
+.twobox::-webkit-scrollbar-button {
+    display: none;
+}
+/* ---------- Done ---------- */
+
+
+
+.box{
+  height: 25vh;
+  background-color: #222020;
+  border-radius: 5px;
+  margin: 6px;
+  margin-top: 30px;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.box h3{
+  color: white;
+  gap: 5px;
+}
+
+.box p{
+  color: white;
+
+}
+
+.box button{
+  max-width: 40%;
+  cursor: pointer;
+  height: 35px;
+  border-radius: 20px;
+  border: none;
+  background-color: white;
+  font-weight: bold;
+  font-size: 14px;
+
+}
+
+.box2{
+  margin-top: 0;
+}
+
+.box2 button{
+  max-width: 50%;
+}
+
+.leftfooter{
+  margin: 10px;
+  margin-top: 80px;
+
+}
+
+.leftfooter span{
+  color: #b3b3b3;;
+  font-size: 14px;
+  padding: 5px;
+  cursor: pointer;
+}
+
+.leftfooter span:hover {
+  color: #fff;
+}
+
+.engbutton{
+  margin-top: 30px;
+  
+}
+
+.engbutton button{
+  height: 35px;
+  width: 75px;
+  border-radius: 15px;
+  cursor: pointer;
+  background-color: #222020;
+  color: white;
+  font-weight: bold;
+  border: none;
+}
+
+.engbutton button:hover {
+    outline: 1px solid white;
+}
+
+.cardcontainer .card img{
+  width: 150px;
+  border-radius: 5px;
+  position: relative;
+}
+
+.heading h1{
+    padding: 5px;
+    margin: 10px;
+    margin-left: 35px;
+    color: white;
+}
+
+.cardcontainer .card{
+  position: relative;
+  border-radius: 8px;
+  margin: 10px;
+  cursor: pointer;
+  background-color: #222020;
+  height: 230px;
+  width: 170px;
+  padding: 10px;
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  background-color: #2e2d2d;
+  transform: translateY(-5px);
+}
+
+.card h3{
+  color: white;
+  padding-top: 5px;
+}
+
+.card p{
+  color: white;
+  padding-top: 3px;
+  font-size: small;
+}
+
+.cardcontainer{
+  display: flex;
+  flex-wrap: wrap;
+  margin: 20px;
+  margin-left: 30px;
+  flex: 1;
+  min-height: 0;
+  height: auto;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  width: calc(100% - 50px);
+}
+
+/* ---------- Designing spotify scrollbar ---------- */
+.cardcontainer::-webkit-scrollbar {
+    width: 8px;
+}
+
+.cardcontainer::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.cardcontainer::-webkit-scrollbar-thumb {
+    background: gray;
+    border-radius: 10px;
+}
+
+.cardcontainer::-webkit-scrollbar-button {
+    display: none;
+}
+/* ---------- Done ---------- */
+
+.play-btn {
+    position: absolute;
+    right: 15px;
+    bottom: 75px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    background-color: #1ed760;
+    color: black;
+
+    font-size: 22px;
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    opacity: 0;
+    transform: translateY(10px);
+
+    transition: all 0.3s ease;
+}
+
+/* Show button when card is hovered */
+.card:hover .play-btn {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Small hover effect on button itself */
+.play-btn:hover {
+    transform: scale(1.08);
+    background-color: #1fdf64;
+}
+
+
+/* ---------- Starting last right side music play bar ---------- */
+
+.playmusicbar{
+ background-color: #181818 !important; /* Dark background instead of green */
+  height: 70px;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+}
+
+.playbutton{
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  
+  left: 800px;
+}
+
+.playbutton {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  width: 40%;
+}
+
+.playbutton img {
+  width: 30px;
+  cursor: pointer;
+  transition: transform 0.2s;
+  filter: invert(1); /* This turns black SVGs into white */
+}
+
+.playbutton button {
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.playbutton img:hover {
+  transform: scale(1.1);
+}
+
+.songinfo {
+  display: flex;
+  align-items: center;
+  width: 30%;
+}
+
+.songinfo img {
+  width: 45px;
+  height: 45px;
+  border-radius: 5px;
+  margin-right: 15px;
+}
+
+.song-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.song-title {
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.song-artist {
+  color: #b3b3b3;
+  font-size: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.songtime {
+  width: 30%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 10px;
+}
+
+.songtime input[type="range"] {
+  width: min(150px, 60%);
+  accent-color: #1ed760;
+  cursor: pointer;
+}
+
+.songtime span {
+  color: white;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+
+/* =========================================
+   MOBILE RESPONSIVENESS (Tablets & Phones)
+   ========================================= */
+
+/* 1. For Tablets and small laptops (max-width: 900px) */
+@media (max-width: 900px) {
+  .left {
+    flex: 0 0 35%;
+    width: 35vw; /* Make the left sidebar a bit wider */
+  }
+  .right {
+    flex: 1 1 65%;
+    width: 65vw; /* Adjust the right side */
+  }
+  .middle {
+    max-width: 300px; /* Shrink the search bar */
+  }
+}
+
+/* 2. For Mobile Phones (max-width: 768px) */
+@media (max-width: 768px) {
+  html,
+  body {
+    height: auto;
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  /* Hide the top nav links (Premium, Support, etc.) to save space */
+  .navflex li:not(.btn-login) {
+    display: none; 
+  }
+  
+  /* Hide the middle search bar on very small screens */
+  .middle {
+    display: none; 
+  }
+
+  /* Stack the main layout vertically instead of side-by-side */
+  .main {
+    flex-direction: column;
+    height: auto;
+    width: calc(100% - 10px);
+    overflow: visible;
+  }
+
+  /* Make the Left Sidebar full width */
+  .left {
+    flex: none;
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    margin-bottom: 10px;
+    overflow: visible;
+  }
+
+  /* Make the Right Side full width */
+  .right {
+    flex: none;
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+    overflow: visible;
+  }
+
+  /* Hide the library footer text to save space */
+  .leftfooter {
+    display: none;
+  }
+
+  /* Adjust the card grid for smaller screens */
+  .cardcontainer {
+    height: auto;
+    width: calc(100% - 20px);
+    margin: 10px;
+    justify-content: center;
+    overflow-x: hidden;
+    overflow-y: visible;
+  }
+
+  .card {
+    width: 45% !important; /* Show 2 cards per row */
+    height: auto;
+    margin-bottom: 15px;
+    padding-bottom: 20px;
+  }
+
+  .card img {
+    width: 100% !important; /* Make album covers fill the card */
+    height: auto;
+  }
+
+  /* Adjust the hover play button for mobile (always show it) */
+  .play-btn {
+    opacity: 1 !important; 
+    transform: translateY(0) !important;
+    bottom: 60px;
+    right: 10px;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  /* Fix the bottom Play Bar layout for mobile */
+  .playmusicbar {
+    flex-direction: column;
+    height: auto;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .songinfo, .playbutton, .songtime {
+    width: 100%; /* Make play bar items full width */
+    justify-content: center; /* Center everything */
+  }
+  
+  .songinfo {
+    justify-content: flex-start; /* Keep song info left-aligned */
+  }
+}
+
+/* 3. For Very Small Phones (max-width: 480px) */
+@media (max-width: 480px) {
+  /* Make cards take up the full width (1 card per row) */
+  .card {
+    width: 100% !important; 
+  }
+
+  /* Hide the previous/next buttons to save space */
+  .playbutton button:first-child,
+  .playbutton button:last-child {
+    display: none;
+  }
+}
